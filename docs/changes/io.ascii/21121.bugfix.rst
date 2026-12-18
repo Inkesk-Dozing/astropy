@@ -1,0 +1,2 @@
+Fix ``HTML.__init__`` raising ``TypeError`` when ``htmldict=None`` is passed
+(e.g. via ``Table.write(..., format="ascii.html", htmldict=None)``).
